@@ -1444,7 +1444,8 @@ LAYER_SCRIPT = """
 #                                    quarter design, mirrored ×4; a mask, inked gold)
 # ornaments/band-faience-tulip.svg  (graft persian/out/band-faience-tulip-colour.svg —
 #                                    one repeat of the tulip band, in its own colours)
-# ornaments/rule-dogmoj.svg         (tazhib found-object rule/dogmoj — 16:1 dash)
+# ornaments/rule-dogmoj.svg         (graft ornaments/dist/rule-dogmoj.svg, a found
+#                                    ornament — 16:1 dash)
 # Inlined as data URIs at build time so index.html works over file:// (CSS
 # mask-image is CORS-restricted; external URLs fail on a null origin).
 ORNAMENTS = {

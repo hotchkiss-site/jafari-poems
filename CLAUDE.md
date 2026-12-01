@@ -40,10 +40,13 @@ A git-based bilingual poetry collection. The poems are translations of Mohammad 
 poems/          one self-contained .poem file per poem — ===meta=== TOML + text sections
 preface/        front matter — one self-contained HTML fragment per section
 ornaments/      vendored SVGs, inlined as data URIs at build time: corner-lachak and
-                band-faience-tulip (copied from jaanam/graft), rule-dogmoj (tazhib's
-                found-object library)
-illuminated/    poems set with ornament, copied in by the graft workshop
-                (demo/poems/build.js, `ship`) — never edited here; leaves.json lists them
+                band-faience-tulip (copied from graft, C:\Oikos\corpus\graft\persian\out),
+                rule-dogmoj (a found ornament, graft's ornaments\dist)
+illuminated/    poems set with ornament, shipped from the scratchpad
+                (C:\Oikos\jaanam\poetry\written\illuminate, whose pieces come from graft's
+                shelf through graft's lib/interface.js): graft's demo/poems/build.js sets its
+                demo/leaves.json and copies the live leaves here with --ship (command in the
+                scratchpad's README.md) — never edited here; leaves.json lists them
                 and the build links each poem, and the home's quiet nav, to its page
 schema.toml     authoritative list of allowed metadata fields
 build_collection.py   renders preface + poems → index.html (tabbed) and drafts → drafts.html
